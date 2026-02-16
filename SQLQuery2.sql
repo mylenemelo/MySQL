@@ -1,0 +1,8 @@
+SELECT
+B.BookID,
+B.Title,
+BA.AuthorName
+FROM BOOKS B
+LEFT JOIN BOOK_AUTHORS BA
+ON B.BookID = BA.BookID
+ORDER BY B.BookID;
